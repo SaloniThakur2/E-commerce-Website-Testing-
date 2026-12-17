@@ -1,4 +1,3 @@
-# E-commerce-Website-Testing-
 # E-Commerce Website – Manual Testing Project
 
 ## Project Overview
